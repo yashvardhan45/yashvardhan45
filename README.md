@@ -30,19 +30,57 @@
 ### Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cpp%2Cc%2Cpython%2Cjava%2Cjavascript%2Ctypescript%2Cdart&theme=dark" alt="Programming languages" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="48" height="48" alt="C++" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="48" height="48" alt="C" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="48" height="48" alt="Python" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="48" height="48" alt="Java" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="48" height="48" alt="JavaScript" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="48" height="48" alt="TypeScript" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" width="48" height="48" alt="Dart" />
+</p>
+
+### Databases
+
+<p>
+  <img src="https://api.iconify.design/simple-icons/postgresql.svg?color=%234169E1" width="48" height="48" alt="PostgreSQL" />
+  <img src="https://api.iconify.design/simple-icons/mongodb.svg?color=%2347A248" width="48" height="48" alt="MongoDB" />
+  <img src="https://api.iconify.design/mdi/database.svg?color=%234479A1" width="48" height="48" alt="SQL database icon" />
 </p>
 
 ### Web & App Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html%2Ccss%2Cjs%2Creact%2Cnextjs%2Cnodejs&theme=dark" alt="Web technologies" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="48" height="48" alt="HTML5" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="48" height="48" alt="CSS3" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="48" height="48" alt="React" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" width="48" height="48" alt="Next.js" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="48" height="48" alt="Node.js" />
+  <img src="https://api.iconify.design/simple-icons/django.svg?color=%2344B78B" width="48" height="48" alt="Django" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original.svg" width="48" height="48" alt="Flask" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="48" height="48" alt="FastAPI" />
+  <img src="https://api.iconify.design/simple-icons/langchain.svg?color=%23FFFFFF" width="48" height="48" alt="LangChain" />
+  <img src="https://api.iconify.design/simple-icons/langgraph.svg?color=%23FFFFFF" width="48" height="48" alt="LangGraph" />
 </p>
 
 ### Tools & Platforms
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git%2Cgithub%2Cvscode%2Clinux%2Cbash%2Cjupyter&theme=dark" alt="Developer tools" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="48" height="48" alt="Git" />
+  <img src="https://api.iconify.design/simple-icons/github.svg?color=%23FFFFFF" width="48" height="48" alt="GitHub" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="48" height="48" alt="Visual Studio Code" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="48" height="48" alt="Linux" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" width="48" height="48" alt="Bash" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" width="48" height="48" alt="Jupyter" />
+  <img src="https://api.iconify.design/simple-icons/jenkins.svg?color=%23D24939" width="48" height="48" alt="Jenkins" />
+  <img src="https://api.iconify.design/simple-icons/grafana.svg?color=%23F46800" width="48" height="48" alt="Grafana" />
+  <img src="https://api.iconify.design/simple-icons/pagerduty.svg?color=%2306AC38" width="48" height="48" alt="PagerDuty" />
+  <img src="https://api.iconify.design/simple-icons/postman.svg?color=%23FF6C37" width="48" height="48" alt="Postman" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/slack/slack-original.svg" width="48" height="48" alt="Slack" />
+  <img src="https://api.iconify.design/simple-icons/claude.svg?color=%23D97757" width="48" height="48" alt="Claude" />
+  <img src="https://api.iconify.design/simple-icons/openai.svg?color=%23FFFFFF" width="48" height="48" alt="OpenAI Codex" />
+  <img src="https://api.iconify.design/simple-icons/mongodb.svg?color=%2347A248" width="48" height="48" alt="MongoDB Atlas" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" width="48" height="48" alt="Oracle" />
+  <img src="https://api.iconify.design/simple-icons/huggingface.svg?color=%23FFD21E" width="48" height="48" alt="Hugging Face" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=soft&height=45&section=header&text=Featured%20Work&fontSize=28&fontAlignY=55&fontColor=58A6FF&color=0:161b22,100:21262d&animation=fadeIn" width="100%" alt="Animated featured work banner" />
